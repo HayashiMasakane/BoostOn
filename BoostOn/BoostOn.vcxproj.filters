@@ -1,0 +1,1000 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="System\Math"><UniqueIdentifier>{da555835-8522-4b17-8db9-80a339c38e2e}</UniqueIdentifier></Filter>
+    <Filter Include="System\Graphics">
+      <UniqueIdentifier>{790b2bb7-b206-402c-bdc9-130aec69a770}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="System\Light">
+      <UniqueIdentifier>{1acd9b3a-a214-485b-970b-c81f6aa15de0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="System\Draw\Primitive">
+      <UniqueIdentifier>{edfa1c65-1002-4214-99c0-586a7ff4fdce}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="System\Model">
+      <UniqueIdentifier>{88c1414f-9674-47c3-b410-832e3ef69530}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="System\Map">
+      <UniqueIdentifier>{224d0ca8-9f48-42f2-802f-89d8766b5f5f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="System\Camera">
+      <UniqueIdentifier>{08e39725-e42e-4fc7-ae15-32ec82370f6d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="System\Effect">
+      <UniqueIdentifier>{67a5ffb5-e870-42de-a88f-37798e5e35e1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="System\File">
+      <UniqueIdentifier>{7db085b7-8141-436e-97fb-738931777c81}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="System\Debug">
+      <UniqueIdentifier>{3168e4a1-9b95-4993-831e-66f36c5c8408}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="System\Core">
+      <UniqueIdentifier>{7b4b26e8-5605-4227-8759-eab7af065dfa}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ThirdParty">
+      <UniqueIdentifier>{418179b6-72ff-49bf-b955-e2b883be22c2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Main">
+      <UniqueIdentifier>{8740975d-389e-4997-92c3-e5cbd546433e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="System">
+      <UniqueIdentifier>{55bd597d-d0fe-42f0-882a-56c0f0aa41a2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="System\Scene">
+      <UniqueIdentifier>{9e56c64a-655b-402b-9485-8a3bf0516caa}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scenes">
+      <UniqueIdentifier>{04a2fcfa-1c20-401a-a71d-6a2b1e23ca40}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="System\GameObject">
+      <UniqueIdentifier>{2ca72378-7087-4f03-a8e3-acf9d92d72ef}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GameObjects">
+      <UniqueIdentifier>{899831be-a1a4-4d00-82f4-5ef1b9351d1d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="System\Draw">
+      <UniqueIdentifier>{8e4b9260-8adf-48b0-b3bc-65a196c9c428}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="System\Input">
+      <UniqueIdentifier>{76de7f2a-b044-45bb-9fac-b213accdbbea}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="System\Sound">
+      <UniqueIdentifier>{4f620d07-7063-4958-a1d9-fafec3a92ef6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="System\Imgui">
+      <UniqueIdentifier>{77eb5cf1-a241-4a50-b12b-71db34ad1999}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Effects">
+      <UniqueIdentifier>{c3a1f5e2-6b0d-4c8a-9e47-2d5b8a1f7c30}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shader">
+      <UniqueIdentifier>{7c96fe04-9b99-4f1e-a947-2f2ebb31a76a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="System\UI">
+      <UniqueIdentifier>{d0742a17-8b2d-495e-aa8e-f439e2e1c781}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="UIs">
+      <UniqueIdentifier>{5b8e3c64-1f0a-4d7e-9a52-3c6d8e1f7a90}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Groups">
+      <UniqueIdentifier>{a4c71d2e-6b93-4f08-8d5a-2e7f1b9c3d46}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="System\Collision">
+      <UniqueIdentifier>{0952ed95-efa8-4b04-8aaa-214253354055}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="System\Beziercurve.cpp"><Filter>System\Math</Filter></ClCompile>
+    <ClCompile Include="System\RandomEngine.cpp"><Filter>System\Math</Filter></ClCompile>
+    <ClCompile Include="Main.cpp">
+      <Filter>Main</Filter>
+    </ClCompile>
+    <ClCompile Include="Application.cpp">
+      <Filter>Main</Filter>
+    </ClCompile>
+    <ClCompile Include="Game.cpp">
+      <Filter>Main</Filter>
+    </ClCompile>
+    <ClCompile Include="System\SceneManager.cpp">
+      <Filter>System\Scene</Filter>
+    </ClCompile>
+    <ClCompile Include="Scene\ScreenFade.cpp">
+      <Filter>System\Scene</Filter>
+    </ClCompile>
+    <ClCompile Include="Scene\LoadScene.cpp">
+      <Filter>System\Scene</Filter>
+    </ClCompile>
+    <ClCompile Include="System\Scene.cpp">
+      <Filter>System\Scene</Filter>
+    </ClCompile>
+    <ClCompile Include="System\PreviewModeUI.cpp">
+      <Filter>System\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="System\EffectPreviewUI.cpp">
+      <Filter>System\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="System\CameraTuning.cpp">
+      <Filter>System\Camera</Filter>
+    </ClCompile>
+    <ClCompile Include="System\Ray.cpp" />
+    <ClCompile Include="System\CameraPosition.cpp">
+      <Filter>System\Camera</Filter>
+    </ClCompile>
+    <ClCompile Include="System\CameraPositionManager.cpp">
+      <Filter>System\Camera</Filter>
+    </ClCompile>
+    <ClCompile Include="System\FollowCamera.cpp">
+      <Filter>System\Camera</Filter>
+    </ClCompile>
+    <ClCompile Include="System\CameraGizmo.cpp">
+      <Filter>System\Camera</Filter>
+    </ClCompile>
+    <ClCompile Include="System\SceneRegistry.cpp">
+      <Filter>System\Scene</Filter>
+    </ClCompile>
+    <ClCompile Include="System\GameObject.cpp">
+      <Filter>System\GameObject</Filter>
+    </ClCompile>
+    <ClCompile Include="System\Renderer.cpp">
+      <Filter>System\Graphics</Filter>
+    </ClCompile>
+    <ClCompile Include="System\GameObjectManager.cpp">
+      <Filter>System\GameObject</Filter>
+    </ClCompile>
+    <ClCompile Include="System\BoxDrawer.cpp">
+      <Filter>System\Draw</Filter>
+    </ClCompile>
+    <ClCompile Include="System\SphereDrawer.cpp">
+      <Filter>System\Draw</Filter>
+    </ClCompile>
+    <ClCompile Include="System\Dx11helper.cpp">
+      <Filter>System\Graphics</Filter>
+    </ClCompile>
+    <ClCompile Include="System\Shape3D.cpp">
+      <Filter>System\Draw\Primitive</Filter>
+    </ClCompile>
+    <ClCompile Include="System\MeshManager.cpp">
+      <Filter>System\Draw</Filter>
+    </ClCompile>
+    <ClCompile Include="System\Camera.cpp">
+      <Filter>System\Camera</Filter>
+    </ClCompile>
+    <ClCompile Include="System\Sprite.cpp">
+      <Filter>System\Graphics</Filter>
+    </ClCompile>
+    <ClCompile Include="System\Texture.cpp">
+      <Filter>System\Graphics</Filter>
+    </ClCompile>
+    <ClCompile Include="System\Shader.cpp">
+      <Filter>System\Graphics</Filter>
+    </ClCompile>
+    <ClCompile Include="System\stb_image.cpp">
+      <Filter>ThirdParty</Filter>
+    </ClCompile>
+    <ClCompile Include="Scene\TitleScene.cpp">
+      <Filter>Scenes</Filter>
+    </ClCompile>
+    <ClCompile Include="System\MouseInput.cpp">
+      <Filter>System\Input</Filter>
+    </ClCompile>
+    <ClCompile Include="System\InputManager.cpp">
+      <Filter>System\Input</Filter>
+    </ClCompile>
+    <ClCompile Include="System\KeyboardInput.cpp">
+      <Filter>System\Input</Filter>
+    </ClCompile>
+    <ClCompile Include="System\PatternFile.cpp">
+      <Filter>System\Map</Filter>
+    </ClCompile>
+    <ClCompile Include="System\MapGenerator.cpp">
+      <Filter>System\Map</Filter>
+    </ClCompile>
+    <ClCompile Include="Scene\GameRule.cpp">
+      <Filter>Scenes</Filter>
+    </ClCompile>
+    <ClCompile Include="Scene\DriftWallBrake.cpp">
+      <Filter>Scenes</Filter>
+    </ClCompile>
+    <ClCompile Include="Scene\GameRulePanel.cpp">
+      <Filter>Scenes</Filter>
+    </ClCompile>
+    <ClCompile Include="Scene\StageCollision.cpp">
+      <Filter>Scenes</Filter>
+    </ClCompile>
+    <ClCompile Include="Scene\GameReferee.cpp">
+      <Filter>Scenes</Filter>
+    </ClCompile>
+    <ClCompile Include="Scene\GameStage01.cpp">
+      <Filter>Scenes</Filter>
+    </ClCompile>
+    <ClCompile Include="GameObject\Player.cpp">
+      <Filter>GameObjects</Filter>
+    </ClCompile>
+    <ClCompile Include="System\FPS.cpp">
+      <Filter>System\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="System\Grid.cpp">
+      <Filter>System\Map</Filter>
+    </ClCompile>
+    <ClCompile Include="GameObject\Slope.cpp">
+      <Filter>GameObjects</Filter>
+    </ClCompile>
+    <ClCompile Include="GameObject\OneWayWall.cpp" />
+    <ClCompile Include="System\OneWayWallDrawer.cpp" />
+    <ClCompile Include="GameObject\Wall.cpp">
+      <Filter>GameObjects</Filter>
+    </ClCompile>
+    <ClCompile Include="GameObject\SpeedArea.cpp">
+      <Filter>GameObjects</Filter>
+    </ClCompile>
+    <ClCompile Include="GameObject\Checkpoint.cpp">
+      <Filter>GameObjects</Filter>
+    </ClCompile>
+    <ClCompile Include="GameObject\Tunnel.cpp">
+      <Filter>GameObjects</Filter>
+    </ClCompile>
+    <ClCompile Include="System\Plane.cpp">
+      <Filter>System\Draw\Primitive</Filter>
+    </ClCompile>
+    <ClCompile Include="System\Cylinder.cpp">
+      <Filter>System\Draw\Primitive</Filter>
+    </ClCompile>
+    <ClCompile Include="System\CylinderMesh.cpp">
+      <Filter>System\Draw</Filter>
+    </ClCompile>
+    <ClCompile Include="System\ConeDrawer.cpp">
+      <Filter>System\Draw</Filter>
+    </ClCompile>
+    <ClCompile Include="System\CylinderDrawer.cpp">
+      <Filter>System\Draw</Filter>
+    </ClCompile>
+    <ClCompile Include="System\Tunnel.cpp">
+      <Filter>System\Draw\Primitive</Filter>
+    </ClCompile>
+    <ClCompile Include="System\TunnelMesh.cpp">
+      <Filter>System\Draw</Filter>
+    </ClCompile>
+    <ClCompile Include="System\TunnelDrawer.cpp">
+      <Filter>System\Draw</Filter>
+    </ClCompile>
+    <ClCompile Include="System\ControllerInput.cpp">
+      <Filter>System\Input</Filter>
+    </ClCompile>
+    <ClCompile Include="System\imgui\imgui.cpp">
+      <Filter>System\Imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="System\imgui\imgui_demo.cpp">
+      <Filter>System\Imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="System\imgui\imgui_draw.cpp">
+      <Filter>System\Imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="System\imgui\imgui_impl_dx11.cpp">
+      <Filter>System\Imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="System\imgui\imgui_impl_win32.cpp">
+      <Filter>System\Imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="System\imgui\imgui_tables.cpp">
+      <Filter>System\Imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="System\imgui\imgui_widgets.cpp">
+      <Filter>System\Imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="System\DebugUI.cpp">
+      <Filter>System\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GameObject\Ground.cpp">
+      <Filter>GameObjects</Filter>
+    </ClCompile>
+    <ClCompile Include="System\Cube.cpp">
+      <Filter>System\Draw\Primitive</Filter>
+    </ClCompile>
+    <ClCompile Include="System\PlaneMesh.cpp">
+      <Filter>System\Draw\Primitive</Filter>
+    </ClCompile>
+    <ClCompile Include="stb_pelin.cpp">
+      <Filter>ThirdParty</Filter>
+    </ClCompile>
+    <ClCompile Include="GameObject\Gool.cpp">
+      <Filter>GameObjects</Filter>
+    </ClCompile>
+    <ClCompile Include="GameObject\StartObject.cpp">
+      <Filter>GameObjects</Filter>
+    </ClCompile>
+    <ClCompile Include="GameObject\CameraPoint.cpp">
+      <Filter>GameObjects</Filter>
+    </ClCompile>
+    <ClCompile Include="GameObject\CameraPointGroup.cpp">
+      <Filter>GameObjects</Filter>
+    </ClCompile>
+    <ClCompile Include="System\Model3D.cpp">
+      <Filter>System\Draw</Filter>
+    </ClCompile>
+    <ClCompile Include="System\StaticMeshRenderer.cpp">
+      <Filter>System\Model</Filter>
+    </ClCompile>
+    <ClCompile Include="System\StaticMesh.cpp">
+      <Filter>System\Model</Filter>
+    </ClCompile>
+    <ClCompile Include="System\AssimpPerse.cpp">
+      <Filter>System\Model</Filter>
+    </ClCompile>
+    <ClCompile Include="System\TreeNode.cpp">
+      <Filter>System\Model</Filter>
+    </ClCompile>
+    <ClCompile Include="System\Utility.cpp">
+      <Filter>System\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="System\Light.cpp">
+      <Filter>System\Light</Filter>
+    </ClCompile>
+    <ClCompile Include="System\LightManager.cpp">
+      <Filter>System\Light</Filter>
+    </ClCompile>
+    <ClCompile Include="System\DirectionalLight.cpp">
+      <Filter>System\Light</Filter>
+    </ClCompile>
+    <ClCompile Include="System\SpotLight.cpp">
+      <Filter>System\Light</Filter>
+    </ClCompile>
+    <ClCompile Include="System\PointLight.cpp">
+      <Filter>System\Light</Filter>
+    </ClCompile>
+    <ClCompile Include="System\AreaLight.cpp">
+      <Filter>System\Light</Filter>
+    </ClCompile>
+    <ClCompile Include="System\Effect.cpp">
+      <Filter>System\Effect</Filter>
+    </ClCompile>
+    <ClCompile Include="System\EffectManager.cpp">
+      <Filter>System\Effect</Filter>
+    </ClCompile>
+    <ClCompile Include="System\EffectSettings.cpp">
+      <Filter>System\Effect</Filter>
+    </ClCompile>
+    <ClCompile Include="Effect\EngineFlare.cpp">
+      <Filter>Effects</Filter>
+    </ClCompile>
+    <ClCompile Include="Effect\GroundDust.cpp">
+      <Filter>Effects</Filter>
+    </ClCompile>
+    <ClCompile Include="Effect\Explosion.cpp">
+      <Filter>Effects</Filter>
+    </ClCompile>
+    <ClCompile Include="Effect\ShockWave.cpp">
+      <Filter>Effects</Filter>
+    </ClCompile>
+    <ClCompile Include="Effect\LensDistortionSphere.cpp">
+      <Filter>Effects</Filter>
+    </ClCompile>
+    <ClCompile Include="Effect\WindSwirl.cpp">
+      <Filter>Effects</Filter>
+    </ClCompile>
+    <ClCompile Include="System\BillboardQuad.cpp">
+      <Filter>System\Graphics</Filter>
+    </ClCompile>
+    <ClCompile Include="System\LoadFile.cpp">
+      <Filter>System\File</Filter>
+    </ClCompile>
+    <ClCompile Include="System\StageFile.cpp">
+      <Filter>System\Map</Filter>
+    </ClCompile>
+    <ClCompile Include="System\SoundManager.cpp">
+      <Filter>System\Sound</Filter>
+    </ClCompile>
+    <ClCompile Include="System\SoundData.cpp">
+      <Filter>System\Sound</Filter>
+    </ClCompile>
+    <ClCompile Include="System\OffscreenSystem.cpp">
+      <Filter>System\Graphics</Filter>
+    </ClCompile>
+    <ClCompile Include="System\DepthStencil.cpp">
+      <Filter>System\Graphics</Filter>
+    </ClCompile>
+    <ClCompile Include="System\ShadowMap.cpp">
+      <Filter>System\Graphics</Filter>
+    </ClCompile>
+    <ClCompile Include="System\SkyDome.cpp">
+      <Filter>System\Graphics</Filter>
+    </ClCompile>
+    <ClCompile Include="System\PostProcess.cpp">
+      <Filter>System\Graphics</Filter>
+    </ClCompile>
+    <ClCompile Include="System\RenderTarget.cpp">
+      <Filter>System\Graphics</Filter>
+    </ClCompile>
+    <ClCompile Include="GameObject\StreetLight.cpp" />
+    <ClCompile Include="GameObject\MonitorObject.cpp" />
+    <ClCompile Include="UI.cpp">
+      <Filter>System\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\Text.cpp">
+      <Filter>UIs</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\Image.cpp">
+      <Filter>UIs</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\ResultPanel.cpp">
+      <Filter>UIs</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\Button.cpp">
+      <Filter>UIs</Filter>
+    </ClCompile>
+    <ClCompile Include="Group\Grid.cpp">
+      <Filter>Groups</Filter>
+    </ClCompile>
+    <ClCompile Include="Input.cpp">
+      <Filter>System\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="UIManager.cpp">
+      <Filter>System\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="System\BGM.cpp">
+      <Filter>System\Sound</Filter>
+    </ClCompile>
+    <ClCompile Include="System\SE.cpp">
+      <Filter>System\Sound</Filter>
+    </ClCompile>
+    <ClCompile Include="System\HumanDriver.cpp" />
+    <ClCompile Include="GameObject\MidPoint.cpp" />
+    <ClCompile Include="System\Collision.cpp">
+      <Filter>System\Collision</Filter>
+    </ClCompile>
+    <ClCompile Include="System\ButtonSensor.cpp">
+      <Filter>System\Collision</Filter>
+    </ClCompile>
+    <ClCompile Include="System\CollisionManager.cpp">
+      <Filter>System\Collision</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="System\Beziercurve.h"><Filter>System\Math</Filter></ClInclude>
+    <ClInclude Include="System\RandomEngine.h"><Filter>System\Math</Filter></ClInclude>
+    <ClInclude Include="System\Polar3D.h"><Filter>System\Math</Filter></ClInclude>
+    <ClInclude Include="System\Transform.h"><Filter>System\Math</Filter></ClInclude>
+    <ClInclude Include="System\Constants.h"><Filter>System\Math</Filter></ClInclude>
+    <ClInclude Include="System\CommonTypes.h"><Filter>System\Math</Filter></ClInclude>
+    <ClInclude Include="Main.h">
+      <Filter>Main</Filter>
+    </ClInclude>
+    <ClInclude Include="Application.h">
+      <Filter>Main</Filter>
+    </ClInclude>
+    <ClInclude Include="Game.h">
+      <Filter>Main</Filter>
+    </ClInclude>
+    <ClInclude Include="System\SceneManager.h">
+      <Filter>System\Scene</Filter>
+    </ClInclude>
+    <ClInclude Include="Scene\ScreenFade.h">
+      <Filter>System\Scene</Filter>
+    </ClInclude>
+    <ClInclude Include="Scene\LoadScene.h">
+      <Filter>System\Scene</Filter>
+    </ClInclude>
+    <ClInclude Include="System\Scene.h">
+      <Filter>System\Scene</Filter>
+    </ClInclude>
+    <ClInclude Include="System\PreviewModeUI.h">
+      <Filter>System\Debug</Filter>
+    </ClInclude>
+    <ClInclude Include="System\EffectPreviewUI.h">
+      <Filter>System\Debug</Filter>
+    </ClInclude>
+    <ClInclude Include="System\CounterWeight.h">
+      <Filter>System\Camera</Filter>
+    </ClInclude>
+    <ClInclude Include="System\CameraTuning.h">
+      <Filter>System\Camera</Filter>
+    </ClInclude>
+    <ClInclude Include="System\Ray.h" />
+    <ClInclude Include="System\CameraPosition.h">
+      <Filter>System\Camera</Filter>
+    </ClInclude>
+    <ClInclude Include="System\CameraPositionManager.h">
+      <Filter>System\Camera</Filter>
+    </ClInclude>
+    <ClInclude Include="System\FollowCamera.h">
+      <Filter>System\Camera</Filter>
+    </ClInclude>
+    <ClInclude Include="System\CameraGizmo.h">
+      <Filter>System\Camera</Filter>
+    </ClInclude>
+    <ClInclude Include="System\SceneRegistry.h">
+      <Filter>System\Scene</Filter>
+    </ClInclude>
+    <ClInclude Include="System\GameObject.h">
+      <Filter>System\GameObject</Filter>
+    </ClInclude>
+    <ClInclude Include="System\GameObjectManager.h">
+      <Filter>System\GameObject</Filter>
+    </ClInclude>
+    <ClInclude Include="System\Renderer.h">
+      <Filter>System\Graphics</Filter>
+    </ClInclude>
+    <ClInclude Include="System\Shape3D.h">
+      <Filter>System\Draw\Primitive</Filter>
+    </ClInclude>
+    <ClInclude Include="System\CellId.h">
+      <Filter>System\Map</Filter>
+    </ClInclude>
+    <ClInclude Include="System\Grid.h">
+      <Filter>System\Map</Filter>
+    </ClInclude>
+    <ClInclude Include="System\BoxDrawer.h">
+      <Filter>System\Draw</Filter>
+    </ClInclude>
+    <ClInclude Include="System\SphereDrawer.h">
+      <Filter>System\Draw</Filter>
+    </ClInclude>
+    <ClInclude Include="System\Material.h">
+      <Filter>System\Draw</Filter>
+    </ClInclude>
+    <ClInclude Include="System\MeshRenderer.h">
+      <Filter>System\Draw</Filter>
+    </ClInclude>
+    <ClInclude Include="System\Mesh.h">
+      <Filter>System\Draw</Filter>
+    </ClInclude>
+    <ClInclude Include="System\Dx11helper.h">
+      <Filter>System\Graphics</Filter>
+    </ClInclude>
+    <ClInclude Include="System\VertexBuffer.h">
+      <Filter>System\Draw</Filter>
+    </ClInclude>
+    <ClInclude Include="System\IndexBuffer.h">
+      <Filter>System\Draw</Filter>
+    </ClInclude>
+    <ClInclude Include="System\BoxMesh.h">
+      <Filter>System\Draw</Filter>
+    </ClInclude>
+    <ClInclude Include="System\MeshManager.h">
+      <Filter>System\Draw</Filter>
+    </ClInclude>
+    <ClInclude Include="System\Camera.h">
+      <Filter>System\Camera</Filter>
+    </ClInclude>
+    <ClInclude Include="System\Sprite.h">
+      <Filter>System\Graphics</Filter>
+    </ClInclude>
+    <ClInclude Include="System\Texture.h">
+      <Filter>System\Graphics</Filter>
+    </ClInclude>
+    <ClInclude Include="System\stb_image.h">
+      <Filter>ThirdParty</Filter>
+    </ClInclude>
+    <ClInclude Include="System\Shader.h">
+      <Filter>System\Graphics</Filter>
+    </ClInclude>
+    <ClInclude Include="Scene\TitleScene.h">
+      <Filter>Scenes</Filter>
+    </ClInclude>
+    <ClInclude Include="System\MouseInput.h">
+      <Filter>System\Input</Filter>
+    </ClInclude>
+    <ClInclude Include="System\InputManager.h">
+      <Filter>System\Input</Filter>
+    </ClInclude>
+    <ClInclude Include="System\KeyboardInput.h">
+      <Filter>System\Input</Filter>
+    </ClInclude>
+    <ClInclude Include="System\PatternFile.h">
+      <Filter>System\Map</Filter>
+    </ClInclude>
+    <ClInclude Include="System\MapGenerator.h">
+      <Filter>System\Map</Filter>
+    </ClInclude>
+    <ClInclude Include="Scene\GameRule.h">
+      <Filter>Scenes</Filter>
+    </ClInclude>
+    <ClInclude Include="Scene\GameReferee.h">
+      <Filter>Scenes</Filter>
+    </ClInclude>
+    <ClInclude Include="Scene\DriftWallBrake.h">
+      <Filter>Scenes</Filter>
+    </ClInclude>
+    <ClInclude Include="Scene\GameRulePanel.h">
+      <Filter>Scenes</Filter>
+    </ClInclude>
+    <ClInclude Include="Scene\StageCollision.h">
+      <Filter>Scenes</Filter>
+    </ClInclude>
+    <ClInclude Include="Scene\DriftResult.h">
+      <Filter>Scenes</Filter>
+    </ClInclude>
+    <ClInclude Include="Scene\GameStage01.h">
+      <Filter>Scenes</Filter>
+    </ClInclude>
+    <ClInclude Include="GameObject\Player.h">
+      <Filter>GameObjects</Filter>
+    </ClInclude>
+    <ClInclude Include="System\FPS.h">
+      <Filter>System\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="GameObject\Slope.h">
+      <Filter>GameObjects</Filter>
+    </ClInclude>
+    <ClInclude Include="System\SlopeMesh.h">
+      <Filter>System\Draw\Primitive</Filter>
+    </ClInclude>
+    <ClInclude Include="GameObject\OneWayWall.h" />
+    <ClInclude Include="System\OneWayWallDrawer.h" />
+    <ClInclude Include="GameObject\Wall.h">
+      <Filter>GameObjects</Filter>
+    </ClInclude>
+    <ClInclude Include="GameObject\SpeedArea.h">
+      <Filter>GameObjects</Filter>
+    </ClInclude>
+    <ClInclude Include="GameObject\Checkpoint.h">
+      <Filter>GameObjects</Filter>
+    </ClInclude>
+    <ClInclude Include="GameObject\Tunnel.h">
+      <Filter>GameObjects</Filter>
+    </ClInclude>
+    <ClInclude Include="System\Plane.h">
+      <Filter>System\Draw\Primitive</Filter>
+    </ClInclude>
+    <ClInclude Include="System\Cylinder.h">
+      <Filter>System\Draw\Primitive</Filter>
+    </ClInclude>
+    <ClInclude Include="System\ConeDrawer.h">
+      <Filter>System\Draw</Filter>
+    </ClInclude>
+    <ClInclude Include="System\CylinderDrawer.h">
+      <Filter>System\Draw</Filter>
+    </ClInclude>
+    <ClInclude Include="CylinderMesh.h">
+      <Filter>System\Draw</Filter>
+    </ClInclude>
+    <ClInclude Include="System\Tunnel.h">
+      <Filter>System\Draw\Primitive</Filter>
+    </ClInclude>
+    <ClInclude Include="System\TunnelDrawer.h">
+      <Filter>System\Draw</Filter>
+    </ClInclude>
+    <ClInclude Include="System\TunnelMesh.h">
+      <Filter>System\Draw</Filter>
+    </ClInclude>
+    <ClInclude Include="System\ControllerInput.h">
+      <Filter>System\Input</Filter>
+    </ClInclude>
+    <ClInclude Include="System\imgui\imconfig.h">
+      <Filter>System\Imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="System\imgui\imgui.h">
+      <Filter>System\Imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="System\imgui\imgui_impl_dx11.h">
+      <Filter>System\Imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="System\imgui\imgui_impl_win32.h">
+      <Filter>System\Imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="System\imgui\imgui_internal.h">
+      <Filter>System\Imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="System\imgui\imstb_rectpack.h">
+      <Filter>System\Imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="System\imgui\imstb_textedit.h">
+      <Filter>System\Imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="System\imgui\imstb_truetype.h">
+      <Filter>System\Imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="System\DebugUI.h">
+      <Filter>System\Debug</Filter>
+    </ClInclude>
+    <ClInclude Include="GameObject\Ground.h">
+      <Filter>GameObjects</Filter>
+    </ClInclude>
+    <ClInclude Include="System\PlaneMesh.h">
+      <Filter>System\Draw\Primitive</Filter>
+    </ClInclude>
+    <ClInclude Include="System\stb_perlin.h">
+      <Filter>ThirdParty</Filter>
+    </ClInclude>
+    <ClInclude Include="System\Cube.h">
+      <Filter>System\Draw\Primitive</Filter>
+    </ClInclude>
+    <ClInclude Include="GameObject\Gool.h">
+      <Filter>GameObjects</Filter>
+    </ClInclude>
+    <ClInclude Include="GameObject\StartObject.h">
+      <Filter>GameObjects</Filter>
+    </ClInclude>
+    <ClInclude Include="GameObject\CameraPoint.h">
+      <Filter>GameObjects</Filter>
+    </ClInclude>
+    <ClInclude Include="GameObject\CameraPointGroup.h">
+      <Filter>GameObjects</Filter>
+    </ClInclude>
+    <ClInclude Include="System\Model3D.h">
+      <Filter>System\Draw</Filter>
+    </ClInclude>
+    <ClInclude Include="System\StaticMeshRenderer.h">
+      <Filter>System\Model</Filter>
+    </ClInclude>
+    <ClInclude Include="System\StaticMesh.h">
+      <Filter>System\Model</Filter>
+    </ClInclude>
+    <ClInclude Include="System\AssimpPerse.h">
+      <Filter>System\Model</Filter>
+    </ClInclude>
+    <ClInclude Include="System\TreeNode.h">
+      <Filter>System\Model</Filter>
+    </ClInclude>
+    <ClInclude Include="System\Utility.h">
+      <Filter>System\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="System\Light.h">
+      <Filter>System\Light</Filter>
+    </ClInclude>
+    <ClInclude Include="System\LightManager.h">
+      <Filter>System\Light</Filter>
+    </ClInclude>
+    <ClInclude Include="System\DirectionalLight.h">
+      <Filter>System\Light</Filter>
+    </ClInclude>
+    <ClInclude Include="System\SpotLight.h">
+      <Filter>System\Light</Filter>
+    </ClInclude>
+    <ClInclude Include="System\PointLight.h">
+      <Filter>System\Light</Filter>
+    </ClInclude>
+    <ClInclude Include="System\AreaLight.h">
+      <Filter>System\Light</Filter>
+    </ClInclude>
+    <ClInclude Include="System\Effect.h">
+      <Filter>System\Effect</Filter>
+    </ClInclude>
+    <ClInclude Include="System\EffectManager.h">
+      <Filter>System\Effect</Filter>
+    </ClInclude>
+    <ClInclude Include="System\EffectSettings.h">
+      <Filter>System\Effect</Filter>
+    </ClInclude>
+    <ClInclude Include="Effect\EngineFlare.h">
+      <Filter>Effects</Filter>
+    </ClInclude>
+    <ClInclude Include="Effect\GroundDust.h">
+      <Filter>Effects</Filter>
+    </ClInclude>
+    <ClInclude Include="Effect\Explosion.h">
+      <Filter>Effects</Filter>
+    </ClInclude>
+    <ClInclude Include="Effect\ShockWave.h">
+      <Filter>Effects</Filter>
+    </ClInclude>
+    <ClInclude Include="Effect\LensDistortionSphere.h">
+      <Filter>Effects</Filter>
+    </ClInclude>
+    <ClInclude Include="Effect\WindSwirl.h">
+      <Filter>Effects</Filter>
+    </ClInclude>
+    <ClInclude Include="System\BillboardQuad.h">
+      <Filter>System\Graphics</Filter>
+    </ClInclude>
+    <ClInclude Include="System\LoadFile.h">
+      <Filter>System\File</Filter>
+    </ClInclude>
+    <ClInclude Include="System\StageFile.h">
+      <Filter>System\Map</Filter>
+    </ClInclude>
+    <ClInclude Include="System\StringConverter.h">
+      <Filter>System\File</Filter>
+    </ClInclude>
+    <ClInclude Include="System\SoundData.h">
+      <Filter>System\Sound</Filter>
+    </ClInclude>
+    <ClInclude Include="System\SoundManager.h">
+      <Filter>System\Sound</Filter>
+    </ClInclude>
+    <ClInclude Include="System\RenderTarget.h">
+      <Filter>System\Graphics</Filter>
+    </ClInclude>
+    <ClInclude Include="System\OffscreenSystem.h">
+      <Filter>System\Graphics</Filter>
+    </ClInclude>
+    <ClInclude Include="System\DepthStencil.h">
+      <Filter>System\Graphics</Filter>
+    </ClInclude>
+    <ClInclude Include="System\ShadowMap.h">
+      <Filter>System\Graphics</Filter>
+    </ClInclude>
+    <ClInclude Include="System\SkyDome.h">
+      <Filter>System\Graphics</Filter>
+    </ClInclude>
+    <ClInclude Include="System\PostProcess.h">
+      <Filter>System\Graphics</Filter>
+    </ClInclude>
+    <ClInclude Include="GameObject\StreetLight.h" />
+    <ClInclude Include="GameObject\MonitorObject.h" />
+    <ClInclude Include="UI.h">
+      <Filter>System\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="UI\Text.h">
+      <Filter>UIs</Filter>
+    </ClInclude>
+    <ClInclude Include="UI\Image.h">
+      <Filter>UIs</Filter>
+    </ClInclude>
+    <ClInclude Include="UI\ResultPanel.h">
+      <Filter>UIs</Filter>
+    </ClInclude>
+    <ClInclude Include="UI\Button.h">
+      <Filter>UIs</Filter>
+    </ClInclude>
+    <ClInclude Include="Group\Grid.h">
+      <Filter>Groups</Filter>
+    </ClInclude>
+    <ClInclude Include="Input.h">
+      <Filter>System\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="UIManager.h">
+      <Filter>System\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="System\BGM.h">
+      <Filter>System\Sound</Filter>
+    </ClInclude>
+    <ClInclude Include="System\SE.h">
+      <Filter>System\Sound</Filter>
+    </ClInclude>
+    <ClInclude Include="resource.h" />
+    <ClInclude Include="System\HumanDriver.h" />
+    <ClInclude Include="GameObject\MidPoint.h" />
+    <ClInclude Include="System\Collision.h">
+      <Filter>System\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="System\ButtonSensor.h">
+      <Filter>System\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="System\CollisionManager.h">
+      <Filter>System\Collision</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="shader\celLookPS.hlsl">
+      <Filter>Shader</Filter>
+    </None>
+    <None Include="shader\depthOfFieldPS.hlsl">
+      <Filter>Shader</Filter>
+    </None>
+    <None Include="shader\blurPS.hlsl">
+      <Filter>Shader</Filter>
+    </None>
+    <None Include="shader\common.hlsl">
+      <Filter>Shader</Filter>
+    </None>
+    <None Include="shader\unlitTexturePS.hlsl">
+      <Filter>Shader</Filter>
+    </None>
+    <None Include="shader\unlitTextureVS.hlsl">
+      <Filter>Shader</Filter>
+    </None>
+    <None Include="shader\fullscreenVS.hlsl">
+      <Filter>Shader</Filter>
+    </None>
+    <None Include="shader\fadePS.hlsl">
+      <Filter>Shader</Filter>
+    </None>
+    <None Include="shader\skyDomePS.hlsl">
+      <Filter>Shader</Filter>
+    </None>
+    <None Include="shader\titleRoadPS.hlsl">
+      <Filter>Shader</Filter>
+    </None>
+    <None Include="shader\titleRoadBase.hlsli">
+      <Filter>Shader</Filter>
+    </None>
+    <None Include="shader\skyCityPS.hlsl">
+      <Filter>Shader</Filter>
+    </None>
+    <None Include="shader\skyDomeVS.hlsl">
+      <Filter>Shader</Filter>
+    </None>
+    <None Include="shader\shadowApplyPS.hlsl">
+      <Filter>Shader</Filter>
+    </None>
+    <None Include="shader\toonPS.hlsl">
+      <Filter>Shader</Filter>
+    </None>
+    <None Include="shader\toonVS.hlsl">
+      <Filter>Shader</Filter>
+    </None>
+    <None Include="shader\chromaticAberrationPS.hlsl">
+      <Filter>Shader</Filter>
+    </None>
+    <None Include="shader\colorGradingPS.hlsl">
+      <Filter>Shader</Filter>
+    </None>
+    <None Include="shader\filmGrainPS.hlsl">
+      <Filter>Shader</Filter>
+    </None>
+    <None Include="shader\monochromePS.hlsl">
+      <Filter>Shader</Filter>
+    </None>
+    <None Include="shader\mosaicPS.hlsl">
+      <Filter>Shader</Filter>
+    </None>
+    <None Include="shader\posterizationPS.hlsl">
+      <Filter>Shader</Filter>
+    </None>
+    <None Include="shader\sepiaPS.hlsl">
+      <Filter>Shader</Filter>
+    </None>
+    <None Include="shader\sharpenPS.hlsl">
+      <Filter>Shader</Filter>
+    </None>
+    <None Include="shader\vignettePS.hlsl">
+      <Filter>Shader</Filter>
+    </None>
+    <None Include="shader\motionBlurPS.hlsl">
+      <Filter>Shader</Filter>
+    </None>
+    <None Include="shader\monitorPS.hlsl">
+      <Filter>Shader</Filter>
+    </None>
+    <None Include="shader\wavePS.hlsl">
+      <Filter>Shader</Filter>
+    </None>
+    <None Include="shader\bloomExtractPS.hlsl">
+      <Filter>Shader</Filter>
+    </None>
+    <None Include="shader\bloomBlurPS.hlsl">
+      <Filter>Shader</Filter>
+    </None>
+    <None Include="shader\bloomCompositePS.hlsl">
+      <Filter>Shader</Filter>
+    </None>
+    <None Include="shader\blendPS.hlsl">
+      <Filter>Shader</Filter>
+    </None>
+    <None Include="shader\irisFadePS.hlsl">
+      <Filter>Shader</Filter>
+    </None>
+    <None Include="shader\lensDistortionSphereVS.hlsl">
+      <Filter>Shader</Filter>
+    </None>
+    <None Include="shader\lensDistortionSpherePS.hlsl">
+      <Filter>Shader</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="System\RoadMask.cpp">
+      <Filter>System\Map</Filter>
+    </ClCompile>
+    <ClInclude Include="System\RoadMask.h">
+      <Filter>System\Map</Filter>
+    </ClInclude>
+    <ClCompile Include="System\RouteFile.cpp">
+      <Filter>System\Map</Filter>
+    </ClCompile>
+    <ClInclude Include="System\RouteFile.h">
+      <Filter>System\Map</Filter>
+    </ClInclude>
+    <ClCompile Include="System\RoutePlayback.cpp">
+      <Filter>System\Map</Filter>
+    </ClCompile>
+    <ClInclude Include="System\RoutePlayback.h">
+      <Filter>System\Map</Filter>
+    </ClInclude>
+    <ClCompile Include="System\SlopeDrawer.cpp">
+      <Filter>System\Draw</Filter>
+    </ClCompile>
+    <ClInclude Include="System\SlopeDrawer.h">
+      <Filter>System\Draw</Filter>
+    </ClInclude>
+    <ClInclude Include="System\RegisterError.h">
+      <Filter>System\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="System\EnsureBoxDrawer.h">
+      <Filter>System\Draw</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="BoostOn.rc" />
+  </ItemGroup>
+</Project>

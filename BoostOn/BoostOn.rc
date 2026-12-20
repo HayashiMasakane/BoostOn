@@ -1,0 +1,7 @@
+// BoostOn resource script
+#include "resource.h"
+
+// HAS_APP_ICON is defined by BoostOn.vcxproj only when Asset\Icon\app.ico exists.
+#ifdef HAS_APP_ICON
+IDI_APPICON ICON "Asset\\Icon\\app.ico"
+#endif

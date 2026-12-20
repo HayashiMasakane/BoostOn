@@ -1,0 +1,6 @@
+Name,Value
+RotateValue,0.1
+RotateRate,0.1
+DriftRotateScale,2
+MaxRoll,0.35
+RollSmooth,0.1

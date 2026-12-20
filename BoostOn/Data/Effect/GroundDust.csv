@@ -1,0 +1,16 @@
+﻿Name,Value,Description
+ColorR,0.55,砂埃の色（R・G・Bは色。Aは最も濃いときの濃さ）
+ColorG,0.55,砂埃の色の緑
+ColorB,0.55,砂埃の色の青
+ColorA,0.3,最も濃いときの濃さ
+SpawnRate,50,1秒あたりに出す粒の数
+ParticleLife,1,粒の寿命（秒）
+RingRadius,4,車の中心から粒を出す位置までの距離
+OutwardSpeed,20,外側へ広がる速さ
+SwirlSpeed,10,渦を巻く向きの速さ
+RiseSpeed,8,上へ昇る速さ
+Drag,2.5,空気抵抗（大きいほど速く減速する）
+InheritVelocity,0.1,車の速度を粒へ引き継ぐ割合
+StartSize,6,出た直後の粒の大きさ
+EndSize,16,消える直前の粒の大きさ
+MaxSpin,1,粒の回転の最大の速さ（ラジアン/秒）

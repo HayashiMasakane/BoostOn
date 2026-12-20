@@ -1,0 +1,12 @@
+Name,Value
+Acceleration,2000
+Deceleration,100
+MaxSpeed,1000
+CurveP0,0
+CurveP1,300
+CurveP2,300
+CurveP3,300
+WallSlideRate,0.2
+WallDecelScale,2
+BoostPower,150
+BoostDuration,3

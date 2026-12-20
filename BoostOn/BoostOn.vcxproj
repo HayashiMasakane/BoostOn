@@ -1,0 +1,501 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{92c5bd2d-f1e3-43f2-b21a-640b952b1f20}</ProjectGuid>
+    <RootNamespace>BoostOn</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <IncludePath>$(ProjectDir)..\assimp\5.2.5\include;$(ProjectDir)..\directxtk\include;$(IncludePath)</IncludePath>
+    <LibraryPath>$(ProjectDir)..\assimp\5.2.5\lib;$(ProjectDir)..\directxtk\lib\x64\Debug;$(LibraryPath)</LibraryPath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <IncludePath>$(ProjectDir)..\assimp\5.2.5\include;$(ProjectDir)..\directxtk\include;$(IncludePath)</IncludePath>
+    <LibraryPath>$(ProjectDir)..\assimp\5.2.5\lib;$(ProjectDir)..\directxtk\lib\x64\Release;$(LibraryPath)</LibraryPath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <IncludePath>$(ProjectDir)..\assimp\5.2.5\include;$(ProjectDir)..\directxtk\include;$(IncludePath)</IncludePath>
+    <LibraryPath>$(ProjectDir)..\assimp\5.2.5\lib;$(ProjectDir)..\directxtk\lib\x64\Debug;$(LibraryPath)</LibraryPath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <IncludePath>$(ProjectDir)..\assimp\5.2.5\include;$(ProjectDir)..\directxtk\include;$(IncludePath)</IncludePath>
+    <LibraryPath>$(ProjectDir)..\assimp\5.2.5\lib;$(ProjectDir)..\directxtk\lib\x64\Release;$(LibraryPath)</LibraryPath>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NOMINMAX</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>$(ProjectDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NOMINMAX</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalIncludeDirectories>$(ProjectDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+    </ClCompile>
+    <Link>
+      <!-- Releaseはコンソール画面を出さない。入口は今までどおり main() -->
+      <SubSystem>Windows</SubSystem>
+      <EntryPointSymbol>mainCRTStartup</EntryPointSymbol>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NOMINMAX</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <AdditionalIncludeDirectories>$(ProjectDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NOMINMAX</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>$(ProjectDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+    </ClCompile>
+    <Link>
+      <!-- Releaseはコンソール画面を出さない。入口は今までどおり main() -->
+      <SubSystem>Windows</SubSystem>
+      <EntryPointSymbol>mainCRTStartup</EntryPointSymbol>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="System\RandomEngine.cpp" />
+    <ClCompile Include="System\Beziercurve.cpp" />
+    <ClCompile Include="Application.cpp" />
+    <ClCompile Include="Game.cpp" />
+    <ClCompile Include="GameObject\CameraPoint.cpp" />
+    <ClCompile Include="GameObject\StartObject.cpp" />
+    <ClCompile Include="GameObject\CameraPointGroup.cpp" />
+    <ClCompile Include="GameObject\Gool.cpp" />
+    <ClCompile Include="GameObject\Player.cpp" />
+    <ClCompile Include="GameObject\SpeedArea.cpp" />
+    <ClCompile Include="GameObject\Checkpoint.cpp" />
+    <ClCompile Include="GameObject\StreetLight.cpp" />
+    <ClCompile Include="GameObject\MonitorObject.cpp" />
+    <ClCompile Include="GameObject\Tunnel.cpp">
+      <ObjectFileName>$(IntDir)GameObject_Tunnel.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="GameObject\Wall.cpp" />
+    <ClCompile Include="System\OneWayWallDrawer.cpp" />
+    <ClCompile Include="GameObject\OneWayWall.cpp" />
+    <ClCompile Include="GameObject\Slope.cpp" />
+    <ClCompile Include="GameObject\Ground.cpp" />
+    <ClCompile Include="System\RoadMask.cpp" />
+    <ClCompile Include="Main.cpp" />
+    <ClCompile Include="Scene\GameStage01.cpp" />
+    <ClCompile Include="System\PatternFile.cpp" />
+    <ClCompile Include="System\MapGenerator.cpp" />
+    <ClCompile Include="Scene\GameRule.cpp" />
+    <ClCompile Include="Scene\GameReferee.cpp" />
+    <ClCompile Include="Scene\DriftWallBrake.cpp" />
+    <ClCompile Include="Scene\GameRulePanel.cpp" />
+    <ClCompile Include="Scene\StageCollision.cpp" />
+    <ClCompile Include="System\RouteFile.cpp" />
+    <ClCompile Include="System\RoutePlayback.cpp" />
+    <ClCompile Include="System\HumanDriver.cpp" />
+    <ClCompile Include="Scene\TitleScene.cpp" />
+    <ClCompile Include="stb_pelin.cpp" />
+    <ClCompile Include="System\AssimpPerse.cpp" />
+    <ClCompile Include="System\BoxDrawer.cpp" />
+    <ClCompile Include="System\SphereDrawer.cpp" />
+    <ClCompile Include="System\Camera.cpp" />
+    <ClCompile Include="System\ControllerInput.cpp" />
+    <ClCompile Include="System\Cube.cpp" />
+    <ClCompile Include="System\ConeDrawer.cpp" />
+    <ClCompile Include="System\Cylinder.cpp" />
+    <ClCompile Include="System\CylinderDrawer.cpp" />
+    <ClCompile Include="System\CylinderMesh.cpp" />
+    <ClCompile Include="System\DebugUI.cpp" />
+    <ClCompile Include="System\DepthStencil.cpp" />
+    <ClCompile Include="System\OffscreenSystem.cpp" />
+    <ClCompile Include="System\Dx11helper.cpp" />
+    <ClCompile Include="System\FPS.cpp" />
+    <ClCompile Include="System\Grid.cpp" />
+    <ClCompile Include="System\GameObject.cpp" />
+    <ClCompile Include="System\CollisionManager.cpp" />
+    <ClCompile Include="System\ButtonSensor.cpp" />
+    <ClCompile Include="System\GameObjectManager.cpp" />
+    <ClCompile Include="System\imgui\imgui.cpp" />
+    <ClCompile Include="System\imgui\imgui_demo.cpp" />
+    <ClCompile Include="System\imgui\imgui_draw.cpp" />
+    <ClCompile Include="System\imgui\imgui_impl_dx11.cpp" />
+    <ClCompile Include="System\imgui\imgui_impl_win32.cpp" />
+    <ClCompile Include="System\imgui\imgui_tables.cpp" />
+    <ClCompile Include="System\imgui\imgui_widgets.cpp" />
+    <ClCompile Include="System\InputManager.cpp" />
+    <ClCompile Include="System\KeyboardInput.cpp" />
+    <ClCompile Include="System\Light.cpp" />
+    <ClCompile Include="System\LightManager.cpp" />
+    <ClCompile Include="System\DirectionalLight.cpp" />
+    <ClCompile Include="System\SpotLight.cpp" />
+    <ClCompile Include="System\PointLight.cpp" />
+    <ClCompile Include="System\AreaLight.cpp" />
+    <ClCompile Include="System\Effect.cpp" />
+    <ClCompile Include="System\EffectManager.cpp" />
+    <ClCompile Include="Effect\EngineFlare.cpp" />
+    <ClCompile Include="Effect\GroundDust.cpp" />
+    <ClCompile Include="Effect\Explosion.cpp" />
+    <ClCompile Include="Effect\ShockWave.cpp" />
+    <ClCompile Include="Effect\LensDistortionSphere.cpp" />
+    <ClCompile Include="Effect\WindSwirl.cpp" />
+    <ClCompile Include="System\BillboardQuad.cpp" />
+    <ClCompile Include="System\LoadFile.cpp" />
+    <ClCompile Include="System\StageFile.cpp" />
+    <ClCompile Include="System\Model3D.cpp" />
+    <ClCompile Include="System\MouseInput.cpp" />
+    <ClCompile Include="System\MeshManager.cpp" />
+    <ClCompile Include="System\Plane.cpp" />
+    <ClCompile Include="System\PlaneMesh.cpp" />
+    <ClCompile Include="System\PostProcess.cpp" />
+    <ClCompile Include="System\SkyDome.cpp" />
+    <ClCompile Include="System\ShadowMap.cpp" />
+    <ClCompile Include="System\Renderer.cpp" />
+    <ClCompile Include="System\RenderTarget.cpp" />
+    <ClCompile Include="System\Scene.cpp" />
+    <ClCompile Include="System\PreviewModeUI.cpp" />
+    <ClCompile Include="System\EffectPreviewUI.cpp" />
+    <ClCompile Include="System\EffectSettings.cpp" />
+    <ClCompile Include="System\CameraTuning.cpp" />
+    <ClCompile Include="System\CameraPosition.cpp" />
+    <ClCompile Include="System\CameraPositionManager.cpp" />
+    <ClCompile Include="System\Ray.cpp" />
+    <ClCompile Include="System\FollowCamera.cpp" />
+    <ClCompile Include="System\CameraGizmo.cpp" />
+    <ClCompile Include="System\SceneManager.cpp" />
+    <ClCompile Include="Scene\LoadScene.cpp" />
+    <ClCompile Include="Scene\ScreenFade.cpp" />
+    <ClCompile Include="System\SceneRegistry.cpp" />
+    <ClCompile Include="System\Shader.cpp" />
+    <ClCompile Include="System\Shape3D.cpp" />
+    <ClCompile Include="System\SoundData.cpp" />
+    <ClCompile Include="System\BGM.cpp" />
+    <ClCompile Include="System\SE.cpp" />
+    <ClCompile Include="System\SoundManager.cpp" />
+    <ClCompile Include="System\Sprite.cpp" />
+    <ClCompile Include="System\StaticMesh.cpp" />
+    <ClCompile Include="System\StaticMeshRenderer.cpp" />
+    <ClCompile Include="System\stb_image.cpp" />
+    <ClCompile Include="System\Texture.cpp" />
+    <ClCompile Include="System\Tunnel.cpp" />
+    <ClCompile Include="System\TunnelDrawer.cpp" />
+    <ClCompile Include="System\SlopeDrawer.cpp" />
+    <ClCompile Include="GameObject\MidPoint.cpp" />
+    <ClCompile Include="System\TunnelMesh.cpp" />
+    <ClCompile Include="System\Collision.cpp" />
+    <ClCompile Include="System\TreeNode.cpp" />
+    <ClCompile Include="System\Utility.cpp" />
+    <ClCompile Include="UI.cpp" />
+    <ClCompile Include="Input.cpp" />
+    <ClCompile Include="UI\Button.cpp" />
+    <ClCompile Include="UI\Text.cpp" />
+    <ClCompile Include="UI\Image.cpp" />
+    <ClCompile Include="UI\ResultPanel.cpp" />
+    <ClCompile Include="Group\Grid.cpp">
+      <ObjectFileName>$(IntDir)Group_Grid.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="UIManager.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="System\Constants.h" />
+    <ClInclude Include="System\Transform.h" />
+    <ClInclude Include="System\CommonTypes.h" />
+    <ClInclude Include="System\RandomEngine.h" />
+    <ClInclude Include="System\Polar3D.h" />
+    <ClInclude Include="System\Beziercurve.h" />
+    <ClInclude Include="Application.h" />
+    <ClInclude Include="resource.h" />
+    <ClInclude Include="CylinderMesh.h" />
+    <ClInclude Include="Game.h" />
+    <ClInclude Include="GameObject\CameraPoint.h" />
+    <ClInclude Include="GameObject\StartObject.h" />
+    <ClInclude Include="GameObject\CameraPointGroup.h" />
+    <ClInclude Include="GameObject\Gool.h" />
+    <ClInclude Include="GameObject\Player.h" />
+    <ClInclude Include="GameObject\SpeedArea.h" />
+    <ClInclude Include="GameObject\Checkpoint.h" />
+    <ClInclude Include="GameObject\StreetLight.h" />
+    <ClInclude Include="GameObject\MonitorObject.h" />
+    <ClInclude Include="GameObject\Tunnel.h" />
+    <ClInclude Include="GameObject\Wall.h" />
+    <ClInclude Include="System\OneWayWallDrawer.h" />
+    <ClInclude Include="GameObject\OneWayWall.h" />
+    <ClInclude Include="GameObject\Slope.h" />
+    <ClInclude Include="System\SlopeMesh.h" />
+    <ClInclude Include="GameObject\Ground.h" />
+    <ClInclude Include="System\RoadMask.h" />
+    <ClInclude Include="Main.h" />
+    <ClInclude Include="Scene\GameStage01.h" />
+    <ClInclude Include="System\PatternFile.h" />
+    <ClInclude Include="System\MapGenerator.h" />
+    <ClInclude Include="Scene\GameRule.h" />
+    <ClInclude Include="Scene\GameReferee.h" />
+    <ClInclude Include="Scene\DriftResult.h" />
+    <ClInclude Include="Scene\DriftWallBrake.h" />
+    <ClInclude Include="Scene\GameRulePanel.h" />
+    <ClInclude Include="Scene\StageCollision.h" />
+    <ClInclude Include="System\RouteFile.h" />
+    <ClInclude Include="System\RoutePlayback.h" />
+    <ClInclude Include="System\HumanDriver.h" />
+    <ClInclude Include="System\EnsureBoxDrawer.h" />
+    <ClInclude Include="Scene\TitleScene.h" />
+    <ClInclude Include="System\StringConverter.h" />
+    <ClInclude Include="System\AssimpPerse.h" />
+    <ClInclude Include="System\BoxDrawer.h" />
+    <ClInclude Include="System\SphereDrawer.h" />
+    <ClInclude Include="System\BoxMesh.h" />
+    <ClInclude Include="System\Camera.h" />
+    <ClInclude Include="System\ControllerInput.h" />
+    <ClInclude Include="System\Cube.h" />
+    <ClInclude Include="System\ConeDrawer.h" />
+    <ClInclude Include="System\Cylinder.h" />
+    <ClInclude Include="System\CylinderDrawer.h" />
+    <ClInclude Include="System\DebugUI.h" />
+    <ClInclude Include="System\DepthStencil.h" />
+    <ClInclude Include="System\OffscreenSystem.h" />
+    <ClInclude Include="System\imgui\imconfig.h" />
+    <ClInclude Include="System\imgui\imgui.h" />
+    <ClInclude Include="System\imgui\imgui_impl_dx11.h" />
+    <ClInclude Include="System\imgui\imgui_impl_win32.h" />
+    <ClInclude Include="System\imgui\imgui_internal.h" />
+    <ClInclude Include="System\imgui\imstb_rectpack.h" />
+    <ClInclude Include="System\imgui\imstb_textedit.h" />
+    <ClInclude Include="System\imgui\imstb_truetype.h" />
+    <ClInclude Include="System\Light.h" />
+    <ClInclude Include="System\LightManager.h" />
+    <ClInclude Include="System\DirectionalLight.h" />
+    <ClInclude Include="System\SpotLight.h" />
+    <ClInclude Include="System\PointLight.h" />
+    <ClInclude Include="System\AreaLight.h" />
+    <ClInclude Include="System\Effect.h" />
+    <ClInclude Include="System\EffectManager.h" />
+    <ClInclude Include="Effect\EngineFlare.h" />
+    <ClInclude Include="Effect\GroundDust.h" />
+    <ClInclude Include="Effect\Explosion.h" />
+    <ClInclude Include="Effect\ShockWave.h" />
+    <ClInclude Include="Effect\LensDistortionSphere.h" />
+    <ClInclude Include="Effect\WindSwirl.h" />
+    <ClInclude Include="System\BillboardQuad.h" />
+    <ClInclude Include="System\LoadFile.h" />
+    <ClInclude Include="System\StageFile.h" />
+    <ClInclude Include="System\Model3D.h" />
+    <ClInclude Include="System\Plane.h" />
+    <ClInclude Include="System\FPS.h" />
+    <ClInclude Include="System\IndexBuffer.h" />
+    <ClInclude Include="System\InputManager.h" />
+    <ClInclude Include="System\KeyboardInput.h" />
+    <ClInclude Include="System\MouseInput.h" />
+    <ClInclude Include="System\MeshManager.h" />
+    <ClInclude Include="System\RegisterError.h" />
+    <ClInclude Include="System\PlaneMesh.h" />
+    <ClInclude Include="System\PostProcess.h" />
+    <ClInclude Include="System\SkyDome.h" />
+    <ClInclude Include="System\ShadowMap.h" />
+    <ClInclude Include="System\RenderTarget.h" />
+    <ClInclude Include="System\Shader.h" />
+    <ClInclude Include="System\SoundData.h" />
+    <ClInclude Include="System\BGM.h" />
+    <ClInclude Include="System\SE.h" />
+    <ClInclude Include="System\SoundManager.h" />
+    <ClInclude Include="System\Sprite.h" />
+    <ClInclude Include="System\StaticMesh.h" />
+    <ClInclude Include="System\StaticMeshRenderer.h" />
+    <ClInclude Include="System\stb_image.h" />
+    <ClInclude Include="System\stb_perlin.h" />
+    <ClInclude Include="System\Texture.h" />
+    <ClInclude Include="System\Tunnel.h" />
+    <ClInclude Include="System\TunnelDrawer.h" />
+    <ClInclude Include="System\SlopeDrawer.h" />
+    <ClInclude Include="GameObject\MidPoint.h" />
+    <ClInclude Include="System\TunnelMesh.h" />
+    <ClInclude Include="System\TreeNode.h" />
+    <ClInclude Include="System\Utility.h" />
+    <ClInclude Include="System\VertexBuffer.h" />
+    <ClInclude Include="System\Dx11helper.h" />
+    <ClInclude Include="System\Material.h" />
+    <ClInclude Include="System\Mesh.h" />
+    <ClInclude Include="System\MeshRenderer.h" />
+    <ClInclude Include="System\GameObject.h" />
+    <ClInclude Include="System\CollisionManager.h" />
+    <ClInclude Include="System\ButtonSensor.h" />
+    <ClInclude Include="System\GameObjectManager.h" />
+    <ClInclude Include="System\Renderer.h" />
+    <ClInclude Include="System\Scene.h" />
+    <ClInclude Include="System\PreviewModeUI.h" />
+    <ClInclude Include="System\EffectPreviewUI.h" />
+    <ClInclude Include="System\EffectSettings.h" />
+    <ClInclude Include="System\CameraTuning.h" />
+    <ClInclude Include="System\CounterWeight.h" />
+    <ClInclude Include="System\CameraPosition.h" />
+    <ClInclude Include="System\CameraPositionManager.h" />
+    <ClInclude Include="System\Ray.h" />
+    <ClInclude Include="System\FollowCamera.h" />
+    <ClInclude Include="System\CameraGizmo.h" />
+    <ClInclude Include="System\SceneManager.h" />
+    <ClInclude Include="Scene\LoadScene.h" />
+    <ClInclude Include="Scene\ScreenFade.h" />
+    <ClInclude Include="System\SceneRegistry.h" />
+    <ClInclude Include="System\Shape3D.h" />
+    <ClInclude Include="System\CellId.h" />
+    <ClInclude Include="System\Grid.h" />
+    <ClInclude Include="System\Collision.h" />
+    <ClInclude Include="UI.h" />
+    <ClInclude Include="Input.h" />
+    <ClInclude Include="UI\Button.h" />
+    <ClInclude Include="UI\Text.h" />
+    <ClInclude Include="UI\Image.h" />
+    <ClInclude Include="UI\ResultPanel.h" />
+    <ClInclude Include="Group\Grid.h" />
+    <ClInclude Include="UIManager.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="shader\bloomBlurPS.hlsl" />
+    <None Include="shader\bloomCompositePS.hlsl" />
+    <None Include="shader\blendPS.hlsl" />
+    <None Include="shader\irisFadePS.hlsl" />
+    <None Include="shader\bloomExtractPS.hlsl" />
+    <None Include="shader\blurPS.hlsl" />
+    <None Include="shader\depthOfFieldPS.hlsl" />
+    <None Include="shader\celLookPS.hlsl" />
+    <None Include="shader\chromaticAberrationPS.hlsl" />
+    <None Include="shader\colorGradingPS.hlsl" />
+    <None Include="shader\common.hlsl" />
+    <None Include="shader\filmGrainPS.hlsl" />
+    <None Include="shader\lensDistortionSpherePS.hlsl" />
+    <None Include="shader\lensDistortionSphereVS.hlsl" />
+    <None Include="shader\monochromePS.hlsl" />
+    <None Include="shader\mosaicPS.hlsl" />
+    <None Include="shader\posterizationPS.hlsl" />
+    <None Include="shader\sepiaPS.hlsl" />
+    <None Include="shader\sharpenPS.hlsl" />
+    <None Include="shader\fullscreenVS.hlsl" />
+    <None Include="shader\skyDomePS.hlsl" />
+    <None Include="shader\skyCityPS.hlsl" />
+    <None Include="shader\titleRoadPS.hlsl" />
+    <None Include="shader\titleRoadBase.hlsli" />
+    <None Include="shader\skyDomeVS.hlsl" />
+    <None Include="shader\fadePS.hlsl" />
+    <None Include="shader\shadowApplyPS.hlsl" />
+    <None Include="shader\toonPS.hlsl" />
+    <None Include="shader\toonVS.hlsl" />
+    <None Include="shader\unlitTexturePS.hlsl" />
+    <None Include="shader\unlitTextureVS.hlsl" />
+    <None Include="shader\motionBlurPS.hlsl" />
+    <None Include="shader\wavePS.hlsl" />
+    <None Include="shader\monitorPS.hlsl" />
+    <None Include="shader\vignettePS.hlsl" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="BoostOn.rc" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <!-- Asset\Icon\app.ico があるときだけアイコンを組み込む(無くてもビルドは通る) -->
+  <Target Name="EnableAppIcon" BeforeTargets="ResourceCompile" Condition="Exists('$(ProjectDir)Asset\Icon\app.ico')">
+    <ItemGroup>
+      <ResourceCompile>
+        <PreprocessorDefinitions>HAS_APP_ICON;%(ResourceCompile.PreprocessorDefinitions)</PreprocessorDefinitions>
+      </ResourceCompile>
+    </ItemGroup>
+  </Target>
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

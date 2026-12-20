@@ -1,0 +1,8 @@
+Key,Value
+MaxCrashCount,3
+TimeLimit,0
+EndOnGoal,1
+CrashResultDelay,1.5
+GoalResultDelay,3
+DeathHitSpeed,200
+DriftEndStopDuration,0.15

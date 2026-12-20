@@ -1,0 +1,13 @@
+FileName,Weight
+Straight_L.csv,3
+Straight_C.csv,3
+Straight_R.csv,3
+Merge_toL.csv,1
+Merge_toC.csv,1
+Merge_toR.csv,1
+Turn_LtoC.csv,2
+Turn_LtoR.csv,2
+Turn_CtoL.csv,2
+Turn_CtoR.csv,2
+Turn_RtoL.csv,2
+Turn_RtoC.csv,2

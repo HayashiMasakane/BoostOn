@@ -1,0 +1,10 @@
+Type,ObjectId,Lane,Row,PosY,RotY,ScaleX,ScaleY,ScaleZ
+Start,,0,-3,0,0,1,1,1
+Goal,,0,2,0,0,1,1,1
+Pattern,,7,7,0,0,100,0,0
+Start,,-2,-3,0,0,1,1,1
+Start,,2,-3,0,0,1,1,1
+Gool,Pat_Goal_Line,0,1,0.200000,0.000000,700.000000,1.000000,30.000000
+StreetLight,Pat_StreetLight_0,-3,1,0.000000,0.000000,1.000000,1.000000,1.000000
+StreetLight,Pat_StreetLight_1,3,1,0.000000,180.000000,1.000000,1.000000,1.000000
+Ground,Pat_Ground_0,0,0,0.000000,0.000000,700.000000,1.000000,700.000000

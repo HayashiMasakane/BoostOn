@@ -1,0 +1,15 @@
+﻿Name,Value,Description
+ColorR,1,風の線の色（R・G・Bは色。Aは濃さ）
+ColorG,0.85,風の線の色の緑
+ColorB,0.2,風の線の色の青
+ColorA,0.6,風の線の濃さ
+SpawnRate,12,1秒あたりに出す線の本数
+ParticleLife,0.8,線1本の寿命（秒）
+SwirlSpeed,3.5,周回する速さ（ラジアン/秒）
+StreakLength,5,線の長さ
+StreakWidth,1.5,線の太さ
+HeightRatioRange,0.85,線が出る高さの範囲（半径に対する割合）
+ActiveDuration,1,発動してから線を出し続ける時間（秒）
+AxisX,1,周回する軸の向き（X・Y・Z。0・1・0で真上）
+AxisY,0,軸の向きのY
+AxisZ,0,軸の向きのZ

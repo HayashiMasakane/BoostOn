@@ -1,0 +1,10 @@
+Key,Value
+RemoveOldestCount,5
+OuterWall,1
+CourseLength,10
+AvoidRepeat,0
+CameraHeightMin,40
+CameraHeightMax,110
+CameraLowHeightMin,10
+CameraLowHeightMax,20
+CameraLowRate,0.35

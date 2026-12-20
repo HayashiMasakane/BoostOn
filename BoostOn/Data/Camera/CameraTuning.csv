@@ -1,0 +1,15 @@
+Name,Value
+BackOffset,0
+HeightOffset,0
+SideOffset,0
+LookatRight,0
+LookatUp,0
+LookatForward,0
+Fov,45
+DistanceSmoothSpeed,3
+RotFollowNear,0.1
+RotFollowFar,0.25
+RotThreshold,0.3
+AnchorBlendSpeed,4
+RollScale,0.1
+RollSmoothSpeed,6
